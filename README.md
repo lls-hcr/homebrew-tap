@@ -3,8 +3,12 @@
 [KidSafe](https://github.com/lls-hcr/kidsafe) is a free, open-source parental control app for macOS, built on Privoxy.
 
 ```bash
-brew install --cask lls-hcr/tap/kidsafe
+brew tap lls-hcr/tap
+brew trust lls-hcr/tap
+brew install --cask kidsafe
 ```
+
+`brew trust` is required by Homebrew for taps outside the official repositories.
 
 The cask always installs the latest release. KidSafe then updates itself, so `brew upgrade` leaves it alone.
 

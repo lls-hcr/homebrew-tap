@@ -4,8 +4,7 @@ cask "kidsafe" do
   version :latest
   sha256 :no_check
 
-  url "https://github.com/lls-hcr/kidsafe/releases/latest/download/KidSafe.dmg",
-      verified: "github.com/lls-hcr/kidsafe/"
+  url "https://github.com/lls-hcr/kidsafe/releases/latest/download/KidSafe.dmg"
   name "KidSafe"
   desc "Free parental control built on Privoxy"
   homepage "https://mizuki.ch/documentation/kidsafe/"
