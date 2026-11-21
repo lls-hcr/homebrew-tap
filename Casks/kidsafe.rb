@@ -23,9 +23,6 @@ cask "kidsafe" do
   ]
 
   caveats <<~EOS
-    KidSafe is not yet notarized by Apple. On first launch, open
-    System Settings > Privacy & Security and click "Open Anyway".
-
     To remove every setting, use KidSafe > Settings > General >
     "Uninstall KidSafe…", or run: brew uninstall --zap --cask kidsafe
   EOS

@@ -19,4 +19,4 @@ brew uninstall --cask kidsafe          # removes the app (the system proxy is re
 brew uninstall --zap --cask kidsafe    # also removes settings and block lists
 ```
 
-KidSafe is not yet notarized by Apple: on first launch, open **System Settings → Privacy & Security** and click **Open Anyway**.
+KidSafe is signed with a Developer ID and notarized by Apple.
