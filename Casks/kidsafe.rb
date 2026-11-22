@@ -14,7 +14,8 @@ cask "kidsafe" do
 
   app "KidSafe.app"
 
-  # Quitter KidSafe retire d'abord le proxy système, puis arrête Privoxy : la connexion n'est jamais coupée.
+  # Quitter KidSafe retire d'abord le proxy système ; Privoxy reste en simple relais (sans filtrer)
+  # jusqu'à la fin de la session, pour que les apps ouvertes gardent leur connexion.
   uninstall quit: "app.kidsafe.KidSafe"
 
   zap trash: [
